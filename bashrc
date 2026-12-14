@@ -122,6 +122,9 @@ alias whoami='whois $(curl -s ifconfig.co)'
 # Dual monitor setup
 alias dualmon="xrandr --auto --output DP-3-1 --primary --mode 2560x1440 --right-of eDP-1 && killall plank && plank&"
 
+# Gitk -> Gitg
+alias gitk='gitg'
+
 # Simple function to copy local bashrc to remote, resolves symlinks and is
 # similar to ssh-copy-id in usage.
 function ssh-copy-bashrc {
